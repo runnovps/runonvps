@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 128 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 130 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 128 apps by category
+- [Home](https://runonvps.com/): Browse all 130 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -60,6 +60,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [TubeArchivist](https://runonvps.com/apps/tubearchivist/): Self-hosted YouTube media server — archive channels and playlists, index metadata and watch your library offline
 - [Kiwix](https://runonvps.com/apps/kiwix/): Offline Wikipedia and website reader — serve ZIM archives over HTTP so any device on your network can browse them without internet
 - [Frigate](https://runonvps.com/apps/frigate/): Local NVR with realtime object detection — record IP cameras and get alerts for people, cars and pets, all processed on your own hardware
+- [Lychee](https://runonvps.com/apps/lychee/): Self-hosted photo management — browse, organize and share your photo library from your own server
 
 ## Productivity / Finance
 
@@ -88,6 +89,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Snipe-IT](https://runonvps.com/apps/snipe-it/): Open-source IT asset and license management — track who has which laptop, license and accessory
 - [Twenty](https://runonvps.com/apps/twenty/): Open-source CRM — a modern Salesforce alternative with contacts, companies, deals and workflows you host yourself
 - [Dawarich](https://runonvps.com/apps/dawarich/): Self-hosted Google Timeline alternative — track, visualize and keep your location history privately on your own server
+- [OpenProject](https://runonvps.com/apps/openproject/): Open-source project management — Gantt charts, agile boards, time tracking and wikis for teams of any size
 
 ## Monitoring / Analytics / Infra
 
