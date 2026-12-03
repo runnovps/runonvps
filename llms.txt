@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 130 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 132 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 130 apps by category
+- [Home](https://runonvps.com/): Browse all 132 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -105,6 +105,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Grafana](https://runonvps.com/apps/grafana/): Open observability and data visualization platform for metrics logs and traces
 - [Matomo](https://runonvps.com/apps/matomo/): Privacy-friendly open-source web analytics platform, the leading Google Analytics alternative with full data control
 - [authentik](https://runonvps.com/apps/authentik/): Open-source identity provider with SSO, OAuth2/OIDC and SAML for your homelab services
+- [Authelia](https://runonvps.com/apps/authelia/): Open-source single sign-on and two-factor authentication portal that protects your self-hosted apps behind one login
 - [RustDesk](https://runonvps.com/apps/rustdesk/): Self-hosted remote desktop server (ID/rendezvous + relay), the open-source TeamViewer/AnyDesk alternative
 - [Headscale](https://runonvps.com/apps/headscale/): Open-source, self-hosted Tailscale control server for a private WireGuard mesh network
 - [Traefik](https://runonvps.com/apps/traefik/): Cloud-native reverse proxy and load balancer that auto-discovers Docker services and terminates TLS
@@ -157,4 +158,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Supabase](https://runonvps.com/apps/supabase/): Open-source Postgres backend with Auth, Storage, Realtime and Edge Functions — a self-hosted Firebase alternative
 - [Directus](https://runonvps.com/apps/directus/): Open-source data platform — instant REST and GraphQL APIs plus a no-code app on top of any SQL database
 - [Appwrite](https://runonvps.com/apps/appwrite/): Open-source backend-as-a-service — auth, databases, storage, functions and realtime in one self-hosted platform
+- [MinIO](https://runonvps.com/apps/minio/): S3-compatible object storage — run your own private cloud storage with buckets and a web console, on a single $5 VPS
 - [Meilisearch](https://runonvps.com/apps/meilisearch/): Lightning-fast open-source search engine with typo tolerance, faceted search and instant results — a single Rust binary with an embedded store
