@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 132 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 134 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 132 apps by category
+- [Home](https://runonvps.com/): Browse all 134 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -31,6 +31,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Node-RED](https://runonvps.com/apps/node-red/): Low-code programming for event-driven applications — wire devices, APIs and services together
 - [Mautic](https://runonvps.com/apps/mautic/): Open-source marketing automation — contact segments, email campaigns, lead scoring and multi-channel workflows you host yourself
 - [LibreTranslate](https://runonvps.com/apps/libretranslate/): Free and open-source machine translation API — self-hosted, offline-capable translation powered by Argos Translate
+- [Kestra](https://runonvps.com/apps/kestra/): Event-driven workflow orchestration — schedule and automate scripts, data pipelines and infrastructure jobs from one visual UI
 
 ## Media / Photos / Files
 
@@ -152,6 +153,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Payload CMS](https://runonvps.com/apps/payload-cms/): TypeScript-first headless CMS and application framework that runs inside Next.js — code-first content models with auto-generated REST and GraphQL APIs and a built-in admin panel
 - [Docmost](https://runonvps.com/apps/docmost/): Open-source collaborative wiki and documentation software — a self-hosted Confluence and Notion alternative with real-time editing, spaces and permissions
 - [Chatwoot](https://runonvps.com/apps/chatwoot/): Open-source customer support inbox — live chat, email, WhatsApp and social messages in one team dashboard
+- [Dashy](https://runonvps.com/apps/dashy/): The most customisable dashboard for self-hosters — a homepage for your homelab with widgets, status checks and themes, configured in one YAML file
 
 ## Backend / Database
 
