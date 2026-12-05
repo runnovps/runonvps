@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 134 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 136 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 134 apps by category
+- [Home](https://runonvps.com/): Browse all 136 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -91,6 +91,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Twenty](https://runonvps.com/apps/twenty/): Open-source CRM — a modern Salesforce alternative with contacts, companies, deals and workflows you host yourself
 - [Dawarich](https://runonvps.com/apps/dawarich/): Self-hosted Google Timeline alternative — track, visualize and keep your location history privately on your own server
 - [OpenProject](https://runonvps.com/apps/openproject/): Open-source project management — Gantt charts, agile boards, time tracking and wikis for teams of any size
+- [OnlyOffice Docs](https://runonvps.com/apps/onlyoffice-docs/): Self-hosted online office suite — collaborative editors for documents, spreadsheets and presentations
 
 ## Monitoring / Analytics / Infra
 
@@ -118,6 +119,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Healthchecks](https://runonvps.com/apps/healthchecks/): Open-source cron and scheduled-task monitoring — get alerted when your jobs don't run on time
 - [CrowdSec](https://runonvps.com/apps/crowdsec/): Open-source intrusion prevention — detect bad behaviour in your server logs and block attackers with a community blocklist
 - [ZeroTier](https://runonvps.com/apps/zerotier/): Software-defined networking — connect devices, VMs and containers as if they share one private LAN
+- [MeshCentral](https://runonvps.com/apps/meshcentral/): Web-based remote monitoring and management — remote desktop, terminal, file transfer and Intel AMT for fleets of computers from one browser console
 
 ## Web / Community / Collaboration
 
