@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 136 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 138 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 136 apps by category
+- [Home](https://runonvps.com/): Browse all 138 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -92,6 +92,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Dawarich](https://runonvps.com/apps/dawarich/): Self-hosted Google Timeline alternative — track, visualize and keep your location history privately on your own server
 - [OpenProject](https://runonvps.com/apps/openproject/): Open-source project management — Gantt charts, agile boards, time tracking and wikis for teams of any size
 - [OnlyOffice Docs](https://runonvps.com/apps/onlyoffice-docs/): Self-hosted online office suite — collaborative editors for documents, spreadsheets and presentations
+- [Collabora Online](https://runonvps.com/apps/collabora-online/): Self-hosted online office suite — collaborative LibreOffice-based editing for documents, spreadsheets and presentations
 
 ## Monitoring / Analytics / Infra
 
@@ -164,3 +165,4 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Appwrite](https://runonvps.com/apps/appwrite/): Open-source backend-as-a-service — auth, databases, storage, functions and realtime in one self-hosted platform
 - [MinIO](https://runonvps.com/apps/minio/): S3-compatible object storage — run your own private cloud storage with buckets and a web console, on a single $5 VPS
 - [Meilisearch](https://runonvps.com/apps/meilisearch/): Lightning-fast open-source search engine with typo tolerance, faceted search and instant results — a single Rust binary with an embedded store
+- [SeaweedFS](https://runonvps.com/apps/seaweedfs/): Distributed S3-compatible object storage — fast blob storage for billions of files with a single-disk-seek lookup
