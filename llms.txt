@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 142 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 145 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 140 apps by category
+- [Home](https://runonvps.com/): Browse all 145 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -93,6 +93,8 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [OpenProject](https://runonvps.com/apps/openproject/): Open-source project management — Gantt charts, agile boards, time tracking and wikis for teams of any size
 - [OnlyOffice Docs](https://runonvps.com/apps/onlyoffice-docs/): Self-hosted online office suite — collaborative editors for documents, spreadsheets and presentations
 - [Collabora Online](https://runonvps.com/apps/collabora-online/): Self-hosted online office suite — collaborative LibreOffice-based editing for documents, spreadsheets and presentations
+- [ERPNext](https://runonvps.com/apps/erpnext/): Open-source ERP for accounting, inventory, HR, CRM and manufacturing
+- [Baserow](https://runonvps.com/apps/baserow/): Open-source no-code database — build apps and workflows on your own data
 
 ## Monitoring / Analytics / Infra
 
@@ -121,6 +123,8 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [CrowdSec](https://runonvps.com/apps/crowdsec/): Open-source intrusion prevention — detect bad behaviour in your server logs and block attackers with a community blocklist
 - [ZeroTier](https://runonvps.com/apps/zerotier/): Software-defined networking — connect devices, VMs and containers as if they share one private LAN
 - [MeshCentral](https://runonvps.com/apps/meshcentral/): Web-based remote monitoring and management — remote desktop, terminal, file transfer and Intel AMT for fleets of computers from one browser console
+- [Caddy](https://runonvps.com/apps/caddy/): Fast, extensible web server with automatic HTTPS — reverse proxy and static hosting with a one-line Caddyfile
+- [changedetection.io](https://runonvps.com/apps/changedetection-io/): Website change detection and monitoring — track content changes, price drops and restock alerts on any page
 
 ## Web / Community / Collaboration
 
@@ -132,7 +136,6 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Cal.com](https://runonvps.com/apps/cal-com/): Scheduling infrastructure for absolutely everyone
 - [Listmonk](https://runonvps.com/apps/listmonk/): High-performance self-hosted newsletter and mailing list manager
 - [FreshRSS](https://runonvps.com/apps/freshrss/): Free self-hostable RSS news aggregator
-- [changedetection.io](https://runonvps.com/apps/changedetection-io/): Website change detection and change alerts
 - [Miniflux](https://runonvps.com/apps/miniflux/): Minimalist and opinionated feed reader
 - [SearXNG](https://runonvps.com/apps/searxng/): Free internet metasearch engine that aggregates results from many search services — users are neither tracked nor profiled
 - [Linkwarden](https://runonvps.com/apps/linkwarden/): Self-hosted collaborative bookmark manager that collects, organizes and archives webpages
