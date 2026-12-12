@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 147 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 149 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 147 apps by category
+- [Home](https://runonvps.com/): Browse all 149 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -175,3 +175,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [wger](https://runonvps.com/apps/wger/): Self-hosted fitness, workout, nutrition and weight tracker — with exercise and ingredient databases, gym management and a REST API
 - [Pixelfed](https://runonvps.com/apps/pixelfed/): Federated photo-sharing platform — a self-hosted, ad-free Instagram alternative on ActivityPub
 - [Misskey](https://runonvps.com/apps/misskey/): Free and open interplanetary microblogging platform — federated social networking with reactions, drive and pages
+- [Mailcow](https://runonvps.com/apps/mailcow/): Full mail server and groupware suite in Docker — Postfix, Dovecot, SOGo webmail, antispam and antivirus in one stack
+- [NodeBB](https://runonvps.com/apps/nodebb/): Node.js forum software for the modern web — real-time topics, chat and notifications with Redis, MongoDB or PostgreSQL
