@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 149 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 151 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 149 apps by category
+- [Home](https://runonvps.com/): Browse all 151 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -94,6 +94,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [OnlyOffice Docs](https://runonvps.com/apps/onlyoffice-docs/): Self-hosted online office suite — collaborative editors for documents, spreadsheets and presentations
 - [Collabora Online](https://runonvps.com/apps/collabora-online/): Self-hosted online office suite — collaborative LibreOffice-based editing for documents, spreadsheets and presentations
 - [ERPNext](https://runonvps.com/apps/erpnext/): Open-source ERP for accounting, inventory, HR, CRM and manufacturing
+- [Odoo](https://runonvps.com/apps/odoo/): Open-source ERP and business apps suite - CRM, sales, inventory, accounting, HR and eCommerce in one system
 - [Baserow](https://runonvps.com/apps/baserow/): Open-source no-code database — build apps and workflows on your own data
 
 ## Monitoring / Analytics / Infra
@@ -177,3 +178,4 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Misskey](https://runonvps.com/apps/misskey/): Free and open interplanetary microblogging platform — federated social networking with reactions, drive and pages
 - [Mailcow](https://runonvps.com/apps/mailcow/): Full mail server and groupware suite in Docker — Postfix, Dovecot, SOGo webmail, antispam and antivirus in one stack
 - [NodeBB](https://runonvps.com/apps/nodebb/): Node.js forum software for the modern web — real-time topics, chat and notifications with Redis, MongoDB or PostgreSQL
+- [phpBB](https://runonvps.com/apps/phpbb/): Classic open-source bulletin board forum in PHP - boards, topics, private messages and extensions
