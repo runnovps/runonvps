@@ -181,3 +181,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Mailcow](https://runonvps.com/apps/mailcow/): Full mail server and groupware suite in Docker — Postfix, Dovecot, SOGo webmail, antispam and antivirus in one stack
 - [NodeBB](https://runonvps.com/apps/nodebb/): Node.js forum software for the modern web — real-time topics, chat and notifications with Redis, MongoDB or PostgreSQL
 - [phpBB](https://runonvps.com/apps/phpbb/): Classic open-source bulletin board forum in PHP - boards, topics, private messages and extensions
+- [Scrutiny](https://runonvps.com/apps/scrutiny/): Hard drive S.M.A.R.T. health monitoring dashboard with failure notifications
+- [Gatus](https://runonvps.com/apps/gatus/): Developer-oriented health dashboard and status page - HTTP, ICMP, TCP and DNS checks with alerting
