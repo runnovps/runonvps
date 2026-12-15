@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 153 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 157 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 153 apps by category
+- [Home](https://runonvps.com/): Browse all 157 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -129,6 +129,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Caddy](https://runonvps.com/apps/caddy/): Fast, extensible web server with automatic HTTPS — reverse proxy and static hosting with a one-line Caddyfile
 - [changedetection.io](https://runonvps.com/apps/changedetection-io/): Website change detection and monitoring — track content changes, price drops and restock alerts on any page
 
+- [GlitchTip](https://runonvps.com/apps/glitchtip/): Open-source error tracking that speaks the Sentry protocol - errors, uptime monitoring and logs
 ## Web / Community / Collaboration
 
 - [WordPress](https://runonvps.com/apps/wordpress/): Open-source CMS and blogging platform
@@ -164,6 +165,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Chatwoot](https://runonvps.com/apps/chatwoot/): Open-source customer support inbox — live chat, email, WhatsApp and social messages in one team dashboard
 - [Dashy](https://runonvps.com/apps/dashy/): The most customisable dashboard for self-hosters — a homepage for your homelab with widgets, status checks and themes, configured in one YAML file
 
+- [Forgejo](https://runonvps.com/apps/forgejo/): Community-run self-hosted Git forge - repositories, issues, pull requests, packages and Actions CI
 ## Backend / Database
 
 - [Supabase](https://runonvps.com/apps/supabase/): Open-source Postgres backend with Auth, Storage, Realtime and Edge Functions — a self-hosted Firebase alternative
