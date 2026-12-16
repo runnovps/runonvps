@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 157 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 159 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 157 apps by category
+- [Home](https://runonvps.com/): Browse all 159 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -185,3 +185,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [phpBB](https://runonvps.com/apps/phpbb/): Classic open-source bulletin board forum in PHP - boards, topics, private messages and extensions
 - [Scrutiny](https://runonvps.com/apps/scrutiny/): Hard drive S.M.A.R.T. health monitoring dashboard with failure notifications
 - [Gatus](https://runonvps.com/apps/gatus/): Developer-oriented health dashboard and status page - HTTP, ICMP, TCP and DNS checks with alerting
+- [Kimai](https://runonvps.com/apps/kimai/): Open-source time tracking for teams - projects, customers, invoicing and reports
+- [Redmine](https://runonvps.com/apps/redmine/): Flexible project management and issue tracking - multiple projects, Gantt, wiki, forums and time tracking
