@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 165 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 167 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 165 apps by category
+- [Home](https://runonvps.com/): Browse all 167 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -79,6 +79,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Vikunja](https://runonvps.com/apps/vikunja/): The task manager you actually own, with projects, tasks, calendars and Kanban boards
 - [Mealie](https://runonvps.com/apps/mealie/): Self-hosted recipe manager and meal planner with URL import and shopping lists
 - [Linkding](https://runonvps.com/apps/linkding/): Self-hosted bookmark manager that is minimal, fast, and easy to set up with Docker
+- [Karakeep](https://runonvps.com/apps/karakeep/): Self-hostable bookmark-everything app - save links, notes and images with AI tagging and full-text search
 - [Wiki.js](https://runonvps.com/apps/wiki-js/): Self-hosted wiki with Markdown editing, Git-backed storage and powerful search
 - [NocoDB](https://runonvps.com/apps/nocodb/): Open-source no-code platform that turns any SQL database into a smart spreadsheet interface
 - [Grist](https://runonvps.com/apps/grist/): Self-hosted spreadsheet-database combining spreadsheets, forms and relational data, the open-source Airtable alternative
@@ -181,6 +182,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Pixelfed](https://runonvps.com/apps/pixelfed/): Federated photo-sharing platform — a self-hosted, ad-free Instagram alternative on ActivityPub
 - [Misskey](https://runonvps.com/apps/misskey/): Free and open interplanetary microblogging platform — federated social networking with reactions, drive and pages
 - [Mailcow](https://runonvps.com/apps/mailcow/): Full mail server and groupware suite in Docker — Postfix, Dovecot, SOGo webmail, antispam and antivirus in one stack
+- [Stalwart](https://runonvps.com/apps/stalwart/): All-in-one mail and collaboration server in Rust - IMAP, JMAP, SMTP, CalDAV and CardDAV in a single container
 - [NodeBB](https://runonvps.com/apps/nodebb/): Node.js forum software for the modern web — real-time topics, chat and notifications with Redis, MongoDB or PostgreSQL
 - [phpBB](https://runonvps.com/apps/phpbb/): Classic open-source bulletin board forum in PHP - boards, topics, private messages and extensions
 - [Scrutiny](https://runonvps.com/apps/scrutiny/): Hard drive S.M.A.R.T. health monitoring dashboard with failure notifications
