@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 169 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 171 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 169 apps by category
+- [Home](https://runonvps.com/): Browse all 171 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -197,3 +197,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [EspoCRM](https://runonvps.com/apps/espocrm/): Open-source CRM - contacts, accounts, opportunities, cases and email in a customizable web app
 - [Huly](https://runonvps.com/apps/huly/): All-in-one project management platform - issues, docs, chat and meetings in one self-hosted workspace
 - [Dolibarr](https://runonvps.com/apps/dolibarr/): Open-source ERP and CRM - contacts, invoices, orders, stock and accounting for small businesses
+- [Woodpecker CI](https://runonvps.com/apps/woodpecker-ci/): Self-hosted CI/CD engine - YAML pipelines in Docker containers for GitHub, Forgejo, Gitea and GitLab
+- [NetBird](https://runonvps.com/apps/netbird/): Self-hosted WireGuard mesh VPN with SSO and access policies - a Tailscale alternative you run yourself
