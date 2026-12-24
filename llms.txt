@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 173 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 175 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 173 apps by category
+- [Home](https://runonvps.com/): Browse all 175 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -32,6 +32,7 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Mautic](https://runonvps.com/apps/mautic/): Open-source marketing automation — contact segments, email campaigns, lead scoring and multi-channel workflows you host yourself
 - [LibreTranslate](https://runonvps.com/apps/libretranslate/): Free and open-source machine translation API — self-hosted, offline-capable translation powered by Argos Translate
 - [Kestra](https://runonvps.com/apps/kestra/): Event-driven workflow orchestration — schedule and automate scripts, data pipelines and infrastructure jobs from one visual UI
+- [GitLab CE](https://runonvps.com/apps/gitlab-ce/): Complete DevOps platform in one install - Git repositories, merge requests, CI/CD pipelines, container registry and issue tracking
 
 ## Media / Photos / Files
 
@@ -132,7 +133,8 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Caddy](https://runonvps.com/apps/caddy/): Fast, extensible web server with automatic HTTPS — reverse proxy and static hosting with a one-line Caddyfile
 - [changedetection.io](https://runonvps.com/apps/changedetection-io/): Website change detection and monitoring — track content changes, price drops and restock alerts on any page
 
-- [GlitchTip](https://runonvps.com/apps/glitchtip/): Open-source error tracking that speaks the Sentry protocol - errors, uptime monitoring and logs
+- [GlitchTip](https://runonvps.com/apps/glitchtip/): Open-source error tracking that speaks the Sentry protocol - errors, uptime monitoring and logs- [Metabase](https://runonvps.com/apps/metabase/): Business intelligence for everyone - visual query builder and SQL over your databases, with dashboards and alerts
+
 ## Web / Community / Collaboration
 
 - [WordPress](https://runonvps.com/apps/wordpress/): Open-source CMS and blogging platform
