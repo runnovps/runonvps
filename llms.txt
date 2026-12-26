@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 177 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 179 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 177 apps by category
+- [Home](https://runonvps.com/): Browse all 179 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -205,3 +205,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Windmill](https://runonvps.com/apps/windmill/): Code-first workflow platform - scripts as APIs, scheduled jobs, flows and internal apps
 - [Apache Superset](https://runonvps.com/apps/apache-superset/): Modern data exploration and visualization platform - build charts and interactive dashboards over any SQL database
 - [Harbor](https://runonvps.com/apps/harbor/): CNCF graduated container registry - store images and OCI artifacts with access control, vulnerability scanning and signing
+- [Apache Airflow](https://runonvps.com/apps/apache-airflow/): Workflow orchestration platform - schedule, monitor and retry Python data pipelines as DAGs
+- [HashiCorp Vault](https://runonvps.com/apps/hashicorp-vault/): Secrets management platform - store, generate and revoke API keys, passwords and certificates with audit logging
