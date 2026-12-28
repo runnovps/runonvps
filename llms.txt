@@ -1,6 +1,6 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 181 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 183 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
@@ -209,3 +209,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [HashiCorp Vault](https://runonvps.com/apps/hashicorp-vault/): Secrets management platform - store, generate and revoke API keys, passwords and certificates with audit logging
 - [Argo CD](https://runonvps.com/apps/argo-cd/): Declarative GitOps continuous delivery for Kubernetes - sync applications from Git with automated rollout and rollback
 - [RabbitMQ](https://runonvps.com/apps/rabbitmq/): Multi-protocol messaging and streaming broker - AMQP, MQTT and STOMP queues with a management UI
+- [Apache Kafka](https://runonvps.com/apps/apache-kafka/): Distributed event streaming platform - publish, store and process high-throughput event streams in KRaft mode
+- [SonarQube](https://runonvps.com/apps/sonarqube/): Code quality and security platform - static analysis, bug and vulnerability detection for 30+ languages
