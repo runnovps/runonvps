@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 183 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 185 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 181 apps by category
+- [Home](https://runonvps.com/): Browse all 185 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -211,3 +211,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [RabbitMQ](https://runonvps.com/apps/rabbitmq/): Multi-protocol messaging and streaming broker - AMQP, MQTT and STOMP queues with a management UI
 - [Apache Kafka](https://runonvps.com/apps/apache-kafka/): Distributed event streaming platform - publish, store and process high-throughput event streams in KRaft mode
 - [SonarQube](https://runonvps.com/apps/sonarqube/): Code quality and security platform - static analysis, bug and vulnerability detection for 30+ languages
+- [ClickHouse](https://runonvps.com/apps/clickhouse/): Column-oriented OLAP database for real-time analytics - SQL queries over billions of rows with high compression
+- [Elasticsearch](https://runonvps.com/apps/elasticsearch/): Distributed search and analytics engine - full-text search, log analytics and vector search over JSON documents
