@@ -1,12 +1,12 @@
 # RunOnVPS
 
-> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 187 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
+> Can I run it on a $5 VPS? Minimum RAM, CPU, disk and monthly cost for 189 self-hosted apps, with Docker Compose quick-start snippets, checked against official documentation.
 
 RunOnVPS is a directory of self-hosted applications. Every app page lists the minimum and recommended VPS configuration (RAM, CPU, disk), the monthly cost on a small VPS, a Docker Compose quick-start, and whether each figure comes from official documentation or is an estimate. There is also a VPS calculator that totals the requirements of a stack of apps, and head-to-head comparison pages.
 
 ## Main pages
 
-- [Home](https://runonvps.com/): Browse all 187 apps by category
+- [Home](https://runonvps.com/): Browse all 189 apps by category
 - [VPS calculator](https://runonvps.com/calculator/): Add apps to a stack and see the total RAM, CPU and disk needed
 - [Providers](https://runonvps.com/providers/): VPS providers with affiliate links
 - [About](https://runonvps.com/about/): How requirements are verified
@@ -215,3 +215,5 @@ RunOnVPS is a directory of self-hosted applications. Every app page lists the mi
 - [Elasticsearch](https://runonvps.com/apps/elasticsearch/): Distributed search and analytics engine - full-text search, log analytics and vector search over JSON documents
 - [PostgreSQL](https://runonvps.com/apps/postgresql/): Relational database management system - ACID SQL database with JSON, full-text search and extensions
 - [Redis](https://runonvps.com/apps/redis/): In-memory data structure server - cache, queues, sessions and real-time data with persistence options
+- [MongoDB](https://runonvps.com/apps/mongodb/): Document database - JSON-like documents, aggregation pipelines and horizontal scaling for application data
+- [MySQL](https://runonvps.com/apps/mysql/): Relational database management system - SQL database behind WordPress and countless web applications
